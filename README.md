@@ -1,6 +1,6 @@
 # Modus Data Website
 
-This repository is a static bilingual website for Modus Data, a Swiss AI and data science company based in Therwil.
+This repository is a static bilingual website for Modus Data, a Swiss AI and data science company based in Zuzgen.
 
 ## What this project contains
 
@@ -14,7 +14,7 @@ This repository is a static bilingual website for Modus Data, a Swiss AI and dat
 ## Company information
 
 - Company name: Modus Data
-- Location: Benkenstrasse 3, 4106 Therwil, Switzerland
+- Location: Tiergärtli 13, 4315 Zuzgen, Switzerland
 - Languages: English and German
 - Source text sources: `data/CV Arthur Jochems AI eng.docx` and `data/Motivation und Businessplan.docx`
 

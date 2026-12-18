@@ -14,8 +14,8 @@ Founder & Principal AI Engineer
 Modus Data  
 
 **Address**  
-Benkenstrasse 3  
-4106 Therwil  
+Tiergärtli 13  
+4315 Zuzgen  
 Switzerland  
 
 **Email**  
